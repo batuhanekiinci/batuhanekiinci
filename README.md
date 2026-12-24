@@ -1,61 +1,55 @@
-<h1 align="center">Batuhan Ekinci</h1>
+# Batuhan Ekinci
 
-<p align="center">
-  <b>Computer Engineer &middot; Cloud Infrastructure &amp; Security &middot; DevOps &middot; Backend</b>
-</p>
+**Computer Engineer. Backend, cloud infrastructure, automation and AI engineering.**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/batuhanekinci/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Batuhan_Ekinci-0a66c2?style=flat-square">
-  </a>
-</p>
+I studied Computer Engineering at Eskişehir Technical University and worked with the Cloud
+Infrastructure, Security & Identity team at Arçelik Global as a Candidate Engineer. I like software
+that stays correct when things go wrong: networks that fail, permissions that are too broad, models
+that make things up.
 
----
+[LinkedIn](https://www.linkedin.com/in/batuhanekinci/)
 
-## About
+## Projects
 
-I am a Computer Engineering graduate of Eskişehir Technical University. I have experience as a Cloud Infrastructure & Security Candidate Engineer at Arçelik Global, as well as in software development.
+Personal projects, each with tests, CI and a list of what it does not do.
 
-I am interested in building reliable, secure and automated infrastructure, and the backend systems that run on top of it.
+### [hookrelay](https://github.com/batuhanekiinci/hookrelay): reliable webhook delivery
 
-## Focus Areas
+Publish an event once; it is signed, delivered and retried until it arrives or is dead-lettered.
+Durable leases over PostgreSQL, idempotent publishing, role-based API keys and SSRF protection
+that holds up against DNS rebinding. CI smoke tests it with Docker Compose and on a throwaway
+Kubernetes cluster.
 
-| Area | What interests me |
-| :-- | :-- |
-| **Cloud Engineering** | Designing and operating workloads on public cloud platforms |
-| **Cloud Security** | Secure-by-default cloud environments and access control |
-| **DevOps** | CI/CD, containerization and repeatable delivery |
-| **Backend Development** | Clean, maintainable services and data-driven applications |
-| **Infrastructure Automation** | Treating infrastructure as code and reducing manual work |
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Docker` `Kubernetes`
 
-## Technology Stack
+### [iamlint](https://github.com/batuhanekiinci/iamlint): AWS IAM policy linter
 
-**Languages**
+Finds privilege escalation combinations, public principals and unscoped GitHub OIDC trust in
+policy files, offline, and fails the pipeline with SARIF output. Usable as a GitHub Action.
 
-![Python](https://img.shields.io/badge/Python-30363d?style=flat-square)
-![Java](https://img.shields.io/badge/Java-30363d?style=flat-square)
-![C](https://img.shields.io/badge/C-30363d?style=flat-square)
-![C++](https://img.shields.io/badge/C++-30363d?style=flat-square)
-![C#](https://img.shields.io/badge/C%23-30363d?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-30363d?style=flat-square)
+`Python` `AWS IAM` `SARIF` `GitHub Actions`
 
-**Cloud Platforms**
+### [citeproof](https://github.com/batuhanekiinci/citeproof): document Q&A with checked citations
 
-![AWS](https://img.shields.io/badge/AWS-30363d?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-30363d?style=flat-square)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-30363d?style=flat-square)
+Answers questions about your documents and discards any claim whose quote is not in the source.
+BM25 retrieval written from scratch, an offline baseline, a Claude adapter and an evaluation
+harness that gates CI.
 
-**Containers & Tooling**
+`Python` `RAG` `Claude API` `SQLite`
 
-![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-30363d?style=flat-square)
-![Git](https://img.shields.io/badge/Git-30363d?style=flat-square)
+## Experience
+
+**Candidate Engineer, Cloud Infrastructure, Security & Identity Team**
+Arçelik Global · remote · December 2023 – July 2024
 
 ## Education
 
-**B.Sc. in Computer Engineering** — Eskişehir Technical University
+**B.Sc. in Computer Engineering**, Eskişehir Technical University · graduated June 2024
+Includes Erasmus study experience in Poland.
 
-## Connect
+## Toolbox
 
-- LinkedIn: [linkedin.com/in/batuhanekinci](https://www.linkedin.com/in/batuhanekinci/)
+| | |
+| :-- | :-- |
+| **In the projects above** | Python, SQL databases, REST APIs, Docker, Kubernetes, GitHub Actions, AWS IAM, Git |
+| **Also in my background** | Java, JavaScript, HTML, CSS, C, C++, C#, Flask, PyTorch, AWS, Azure, Google Cloud |
